@@ -1,9 +1,11 @@
-FROM node:20
+FROM node:20-alpine
+
+# Smallest possible base: install git only
+RUN apk add --no-cache git
 
 WORKDIR /app
 
-RUN apt-get update && apt-get install -y git && rm -rf /var/lib/apt/lists/*
-
+# Copy only what we need for runtime (no build step)
 COPY . .
 
 EXPOSE 8080

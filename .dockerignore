@@ -1,0 +1,26 @@
+# VCS
+.git
+.gitignore
+
+# Dependencies
+node_modules
+
+# Logs
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Build artifacts / caches
+dist
+build
+.cache
+.parcel-cache
+.next
+.vercel
+.turbo
+.vscode
